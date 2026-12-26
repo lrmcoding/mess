@@ -1,0 +1,24 @@
+# 账本、原始资料和本地配置请保存在仓库外
+private/
+*-private/
+*.private.*
+.env
+.env.*
+*.pem
+*.key
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.db
+*.sqlite*
+*.log
+.ipynb_checkpoints/
+__pycache__/
